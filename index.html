@@ -135,7 +135,7 @@
                     <div class="layer">
                         <h3>CardioAgent-Ops</h3>
                         <p>A containerized, end-to-end clinical decision platform for cardio-acoustic analysis of heart sounds (PCG). It merges the PASCAL and PhysioNet datasets and benchmarks five models (Decision Tree, SVM, custom CNN, ResNet transfer learning, Transformer-CNN), tracked in MLflow. The best model by recall on the pathological class is exported to ONNX. A QLoRA fine-tuned LLM, served locally with Ollama/vLLM, works with a RAG pipeline over ESC clinical guidelines and a LangGraph multi-agent chain (Analyst, Cardiologist, Auditor). Pydantic guardrails validate outputs. The platform runs as 6 Docker Compose micro-services behind a FastAPI gateway, with a Pytest and GitHub Actions CI/CD pipeline.</p>
-                        <a href="https://github.com/zaineb1802/private"><i class="fa-solid fa-link"></i></a>
+                        <a href="https://github.com/zaineb1802/CardioAgent"><i class="fa-solid fa-link"></i></a>
                     </div>
                 </div>
 
@@ -143,7 +143,7 @@
                     <img src="images/Background-pic.jpg">
                     <div class="layer">
                         <h3>AutoInsight</h3>
-                        <p>An LLM-powered multi-agent system that automates end-to-end machine learning pipelines from raw data to final insights. Built on a LangGraph-based architecture, it orchestrates specialized agents for EDA, preprocessing, feature engineering, and modeling, while an LLM-driven NLP parser extracts user intent and target variables directly from natural language input. The system ensures robustness through validation mechanisms and generates a structured report summarizing insights, model decisions, and performance.</p>
+                        <p>AutoInsight is an agentic AutoML platform that turns plain-language prediction goals and tabular data into validated, deployable machine-learning pipelines. Built with LangGraph, it coordinates specialized agents for data profiling, planning, preprocessing, feature engineering, model evaluation, tuning, and reporting. Review agents detect issues such as target leakage, overfitting, and unsuitable validation strategies, then route corrective actions to the relevant stage. The system compares models using cross-validation, supports time- and group-aware holdouts, and provides LLM-assisted goal and column analysis with rule-based fallbacks. A React/FastAPI interface and CLI provide access to exported models, prediction explanations, and structured reports.</p>
                         <a href="https://github.com/zaineb1802/AutoInsight"><i class="fa-solid fa-link"></i></a>
                     </div>
                 </div>
